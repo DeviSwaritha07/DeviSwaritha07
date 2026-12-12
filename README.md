@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-- Your name<br>- B.Tech CSE student at Vignan University<br>- Interested in Data Analytics and Machine Learning<br>
+- Y.Devi Swaritha<br>- B.Tech CSE student at Vignan University<br>- Interested in Data Analytics and Machine Learning<br>
 
 
 ## 🌐 Socials:
